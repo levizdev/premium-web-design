@@ -68,7 +68,7 @@ mkdir -p ~/.claude/skills
 cp -r premium-web-design/skills/premium-web-design ~/.claude/skills/
 ```
 
-**Claude в браузере и приложении:** скачайте `premium-web-design.zip` из [Releases](https://github.com/levizdev/premium-web-design/releases) и загрузите его в настройках, в разделе скиллов.
+**Claude в браузере и приложении:** скачайте [premium-web-design.zip](https://github.com/levizdev/premium-web-design/raw/main/premium-web-design.zip) и загрузите его в настройках, в разделе скиллов.
 
 Ключи и программы не нужны. Для аудита и живых примеров агенту пригодится браузер.
 
